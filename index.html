@@ -216,7 +216,7 @@ footer a{text-decoration:underline;text-underline-offset:2px;display:inline-bloc
 @media(min-width:700px){.service-hero{padding:42px}.service-links{margin:30px 0 20px}}
 @media(max-width:350px){.service-hero{padding:18px}}
 
-</style>
+[id]{scroll-margin-top:18px}.price-row:target,p:target{outline:2px solid #8799ac;outline-offset:3px;border-radius:6px}</style>
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
@@ -252,12 +252,12 @@ footer a{text-decoration:underline;text-underline-offset:2px;display:inline-bloc
 <div class="summary">
   <details id="services"><summary>Услуги и цены</summary><div class="details">
     <div class="price-row"><span>Входные двери</span><strong>от 1 500 ₽</strong></div>
-    <div class="price-row"><span>Межкомнатные двери</span><strong>от 1 000 ₽</strong></div>
+    <div class="price-row" id="interior"><span>Межкомнатные двери</span><strong>от 1 000 ₽</strong></div>
     <div class="price-row"><span>Вскрытие авто</span><strong>от 2 000 ₽</strong></div>
     <div class="price-row"><span>Замена замков</span><strong>от 1 200 ₽</strong></div>
     <p>Вскрываем также офисные двери. Окончательная стоимость зависит от замка и ситуации. Согласуйте её с мастером до выезда.</p>
   </div></details>
-  <details id="how"><summary>Как проходит вызов?</summary><div class="details"><p>Если ключи потерялись, дверь не открывается или автомобиль оказался заперт, звоните SOS74. Сообщите мастеру адрес в Челябинске, тип двери и ситуацию. По телефону согласуем время приезда и стоимость.</p><p>Работаем по заявке владельца или уполномоченного лица. Для автомобиля подготовьте ПТС, СТС или доверенность, для квартиры — подтверждение права доступа. Если замок требует ремонта или замены, мастер обсудит это до начала работы.</p></div></details>
+  <details id="how"><summary>Как проходит вызов?</summary><div class="details"><p>Если ключи потерялись, дверь не открывается или автомобиль оказался заперт, звоните SOS74. Сообщите мастеру адрес в Челябинске, тип двери и ситуацию. По телефону согласуем время приезда и стоимость.</p><p id="conditions">Работаем по заявке владельца или уполномоченного лица. Для автомобиля подготовьте ПТС, СТС или доверенность, для квартиры — подтверждение права доступа. Если замок требует ремонта или замены, мастер обсудит это до начала работы.</p></div></details>
 </div>
 <section class="service-links" aria-labelledby="service-links-title"><h2 id="service-links-title">Услуги мастера в Челябинске</h2><p>Выберите свою ситуацию: цены, условия выезда и что подготовить перед вызовом.</p><div class="service-grid"><a class="service-card" href="/vskrytie-kvartir.html"><strong>Вскрытие квартир и дверей</strong><span>Входные двери от 1 500 ₽, межкомнатные от 1 000 ₽. Что сообщить мастеру и какие документы подготовить.</span><b>Подробнее →</b></a><a class="service-card" href="/vskrytie-avto.html"><strong>Вскрытие авто</strong><span>Открытие автомобиля от 2 000 ₽. Ключи остались в салоне, дверь не открывается или села батарея.</span><b>Подробнее →</b></a><a class="service-card" href="/zamena-zamkov.html"><strong>Замена замков</strong><span>Замена и установка от 1 200 ₽. Когда стоит заменить механизм, а когда достаточно диагностики.</span><b>Подробнее →</b></a></div></section>
 <footer id="about">
@@ -295,5 +295,6 @@ footer a{text-decoration:underline;text-underline-offset:2px;display:inline-bloc
 })();
 </script>
 <script>(function(){var key='sos74_cookie_consent',bar=document.getElementById('cookiebar'),saved;try{saved=localStorage.getItem(key);}catch(e){}if(!saved)bar.classList.add('show');document.getElementById('cookieAccept').addEventListener('click',function(){try{localStorage.setItem(key,'accepted');}catch(e){}bar.classList.remove('show');});})();</script>
+<script>(function(){function openTarget(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var e=document.getElementById(id);if(!e)return;var d=e.closest('details');if(d)d.open=true;requestAnimationFrame(function(){e.scrollIntoView({block:'start'});});}window.addEventListener('hashchange',openTarget);window.addEventListener('DOMContentLoaded',openTarget);})();</script>
 </body>
 </html>
